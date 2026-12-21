@@ -35,6 +35,20 @@ npm start               # http://localhost:4000 serves the API and the built app
 npm test                # server (23 tests) then client (15 tests)
 ```
 
+## Screenshots
+
+### Dashboard
+
+![Movie watchlist dashboard](screenshots/dashboard.png)
+
+### Movie library
+
+![Movie library](screenshots/movies.png)
+
+### Statistics
+
+![Movie viewing statistics](screenshots/statistics.png)
+
 ### Configuration
 
 | Variable | Default | Purpose |
